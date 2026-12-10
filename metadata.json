@@ -1,0 +1,6 @@
+{
+  "name": "RAKA Trending",
+  "description": "All-in-one global finance, Indian & international markets, cryptocurrency, precious metals, AI market analysis, and trending technology platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
